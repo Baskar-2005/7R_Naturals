@@ -1,0 +1,6 @@
+{
+  "name": "7R Naturals",
+  "description": "Handmade Skincare & Customized Gifts - Natural care, thoughtfully handmade, beautifully gifted.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

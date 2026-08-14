@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+
+  --color-cream: #FAF8F5;
+  --color-cream-dark: #F3EFEA;
+  --color-cream-card: #FAF6F0;
+  --color-botanical: #1B3B2B;
+  --color-botanical-dark: #12281D;
+  --color-botanical-light: #2A533E;
+  --color-sage: #6B8E7B;
+  --color-sage-light: #E8EFEA;
+  --color-gold: #C5A059;
+  --color-charcoal: #1F2421;
+}
+
+/* Custom Utilities */
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-cormorant {
+  font-family: var(--font-cormorant);
+}
+
+/* Hide scrollbar for clean horizontal carousel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom subtle blur effects */
+.glass-cream {
+  background: rgba(250, 248, 245, 0.88);
+  backdrop-filter: blur(12px);
+}
+
+.glass-dark {
+  background: rgba(18, 40, 29, 0.92);
+  backdrop-filter: blur(12px);
+}
+
